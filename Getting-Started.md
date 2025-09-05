@@ -16,4 +16,4 @@ Then you can create your YAML file in the directory.
 Note that in older versions than v0.3 Patch 01, only the '.yml' is accepted.
 
 # First Command
-Continue by [creating your first command](https://github.com/Ontey6/CustomCommand/wiki/Tutorial#creating-the-first-command)
+Continue by [creating your first command](https://github.com/Ontey6/CustomCommand/wiki/Tutorial)
