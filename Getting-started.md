@@ -1,5 +1,5 @@
 # Custom Command Wiki
-Here you can learn how to master this plugin, and maybe one day, you will ascend into plugin development yourself.
+Here you can learn how to master this plugin, and maybe one day, get into plugin development yourself.
 
 # Preparation
 You should know:
