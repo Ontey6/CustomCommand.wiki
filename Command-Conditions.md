@@ -5,7 +5,7 @@ The commands Field has to be a List.
 # Format
 Conditions follow the Actionholder Format, so they might look different for you.
 
-Conditions accept the [Config true values](Config#Boolean True) as true.
+Conditions accept the [Config true values](Config#Boolean-True) as true.
 
 Structure:
 `<!condition> condition`
@@ -29,7 +29,7 @@ re-op:
 ```
 
 As you see, `==`, an operator is used here.
-A full [list of operators](Command Conditions#Operators) is down below.
+A full [list of operators](Command-Conditions#Operators) is down below.
 
 but let's say you have 2 admins.
 Then you can use the `or` / `||` operator:
