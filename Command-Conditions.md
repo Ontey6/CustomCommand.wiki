@@ -29,7 +29,7 @@ re-op:
 ```
 
 As you see, `==`, an operator is used here.
-A full [list of operators](Conditions#Operators) is down below.
+A full [list of operators](Command Conditions#Operators) is down below.
 
 but let's say you have 2 admins.
 Then you can use the `or` / `||` operator:
