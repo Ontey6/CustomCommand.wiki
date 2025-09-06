@@ -7,7 +7,7 @@ You should know:
 # Getting Started
 To start, you first want to create a file.
 
-You need to create the file in 'plugins/CustomCommand/commands/' in your server directory.
+the file needs to be in `plugins/CustomCommand/commands/` in your server directory.
 
 If in the plugins directory, there is no 'CustomCommand' folder, start and stop the server, so the plugin can load it.
 
