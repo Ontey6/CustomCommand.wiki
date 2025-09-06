@@ -59,7 +59,7 @@ The tab completer that is shown when a command has none set.
 Settings related to tab removal
 
 ## Remove Namespaced Plugin Commands
-Removes all commands that start with the [default namespace](idk)
+Removes all commands that start with the [default namespace](Config#namespace)
 
 `remove-namespaced-plugin-commands: false`
 
