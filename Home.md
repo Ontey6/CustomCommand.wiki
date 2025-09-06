@@ -1,1 +1,1 @@
-Welcome to the CustomCommand wiki!
+You can start by [Getting Started](Getting-Started)
