@@ -1,7 +1,7 @@
 # Where to use
 Conditions can only be used in commands or advanced broadcast.
 
-Here we are using Command Conditions, [Advanced Broadcast Conditions](Advanced-Broadcast-Conditions) are different.
+Here we are using Command Conditions, [Advanced Broadcast Conditions](Advanced-Broadcast#Conditions) are different.
 
 The commands Field has to be a List.
 
