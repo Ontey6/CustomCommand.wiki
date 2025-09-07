@@ -1,6 +1,6 @@
 # Preparation
 You should know:
-- The basics of the [YAML file format](YAML-Crash-Course)
+- The basics of the [YAML file format](https://github.com/Ontey6/CustomCommand/wiki/YAML-Crash-Course)
 - How you can set permissions with the Luckperms plugin
 - How Minecraft commands work / how to run them
 
