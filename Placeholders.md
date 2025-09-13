@@ -56,6 +56,11 @@ Placeholders are like variables that are replaced with something different.
 | players-online             | Online players list joined by ", "         | String         |
 | space                      | A single space character                   | String         |
 | backslash                  | A backslash character                      | String         |
+| argN (arg1)...             | The given argument                         | String         |
+| argN.. (arg1..)...         | The given argument and every following one | String         |
+| arg..N (arg..1)...         | The given argument and all before          | String         |
+| argN..N2 (arg1..3)...      | The given arg, all before N2 and N2        | String         |
+| args-length                | The amount of args                         | int            |
 
 # Actionholders
 Actionholders run something when parsed and return nothing
