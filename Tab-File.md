@@ -1,5 +1,5 @@
 # Deprecated
-This is deprecated because it will soon appear in a new Plugin `CommandActions`.
+This is deprecated because it will soon appear in a new Plugin called `CommandActions`.
 
 Also, CustomCommand, as the name says, is a plugin to create commands, not modify behavior.
 
