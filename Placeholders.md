@@ -59,7 +59,7 @@ Placeholders are like variables that are replaced with something different.
 | argN (arg1)...             | The given argument                         | String         |
 | argN.. (arg1..)...         | The given argument and every following one | String         |
 | arg..N (arg..1)...         | The given argument and all before          | String         |
-| argN..N2 (arg1..3)...      | The given arg, all before N2 and N2        | String         |
+| argN..N2 (arg1..3)...      | The given arg, all before N2, and N2        | String         |
 | args-length                | The amount of args                         | int            |
 
 # Actionholders
