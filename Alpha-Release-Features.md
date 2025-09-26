@@ -1,47 +1,39 @@
 # About
 Alpha release features are features, that are still in alpha development and can either only be downloaded from git-hub or aren't even accessible yet.
 
-# Macro Strings
-_might be renamed soon_
+# Advanced Coloring - v0.5
+Added full component (mini-message) support.
 
-Right now, Macro Strings can do 2 things:
+I'll just showcase some of component's capabilities.
 
-## Math operations
+## Legacy Color Codes
+You need to memorize random characters, and have only limited colors.
 
-Math operations expect the format `number + op + number` and won't be recognized as such otherwise.
+Still they are short and efficient to use,
+other than mini-message which makes you type out the colors
 
-The allowed characters are:
+That is the main reason they are still commonly used
 
-| Operator | Description           |
-|----------|-----------------------|
-| *        | Multiplication        |
-| /        | Division              |
-| %        | Remainder of division |
-| +        | Addition              |
-| ^        | Exponentiation        |
-| -        | Subtraction           |
+You can use & or § to create these colors:
 
-Example:
+`&eHello, §bPlayer`
 
-`10 + 10` to `20`
+When using &, you can also escape them with &&:
 
-## Ternary
+`&e&&e &c&&c`
 
-Ternary is like an if statement but much shorter.
+But because the § codes are standardized in even vanilla minecraft, they are inescapable.
 
-Ternary follows this format: `condition ? if true : if false`
+## Legacy Hex
+If you used another plugin that uses this format frequently,
+you can easily use them here too.
 
-If you don't know ternary, if the condition is true, the `if true` output is returned, otherwise it returns `if false`
+They follow the format &#<hex> or §#<hex>, where <hex> is your hex number:
 
-This is very convenient in this situation, for example:
+`&#ff0000Red §#00ff00Green &#0000ffBlue`
 
-```yaml
-# Conditions
-- '<!condition> <arg1>'
-- '<!msg>&eYes'
-- '<!condition> <arg1> == false'
-- '<!msg>&cNo'
+They can also be escaped with &&# or §§#:
 
-# Ternary
-- '<!msg>$(<arg1> ? &eYes : &cNo)'
-```
+`&&#aa00ff`
+
+## Components
