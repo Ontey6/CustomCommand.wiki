@@ -22,7 +22,7 @@ Types give you more specific control about what the user can type
 
 You can apply them by setting them as the argument:
 
-```
+```yaml
 args:
   1: int
   2: char
