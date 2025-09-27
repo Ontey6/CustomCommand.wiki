@@ -29,3 +29,19 @@ But you can make the always stay with the `static` prefix:
 `static` follows the placeholder format.
 
 Tab automatically gets sorted, I can't do anything against that.
+
+# No-Tab
+No-Tab is the tab that is displayed when none is set.
+
+You can simple set it in the `no-tab` field.
+
+No-Tab supports the `players`, which returns the list of players,
+and `none`, which just makes the tab disappear (equivalent to '[]')
+
+```yaml
+no-tab:
+  - not
+  - set
+```
+
+This defaults to to `players`
