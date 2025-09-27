@@ -8,7 +8,7 @@ They are very helpful, so you don't have to make different commands for every ac
 # How to use
 In your command, you can just add the listed section `args`:
 
-```
+```yaml
 command:
   args:
     1: [] # Anything allowed
