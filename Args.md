@@ -30,7 +30,7 @@ args:
 
 All types available:
 
-| Name         | Restrictions                             | Signatures                                |
+| Name         | Description                              | Signatures                                |
 |--------------|------------------------------------------|-------------------------------------------|
 | **STR**      | Anything                                 | `"str"`, `"string"`, `"any"`              |
 | **CHAR**     | One singular character                   | `"char"`, `"character"`                   |
