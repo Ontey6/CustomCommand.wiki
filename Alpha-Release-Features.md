@@ -39,6 +39,22 @@ They can also be escaped with &&# or §§#:
 ## Mini Message
 [Mini Message](https://docs.advntr.dev/minimessage/index.html) is a format that lets you create astonishing hex colors and gradients.
 
+You can add simple colors like this:
+
+`<red>` `<green>` `<blue>`
+
+But it also supports hex:
+
+`<#ff00ff>`
+
+This plugin specifically also supports rgb:
+
+`<255,100,0>`
+
+Actually, this plugin translates all possibilities that to specify a color to mini-message.
+
+Just because mini-message blocks legacy codes.
+
 # Argument Tab
 Sets the tab to reflect the args
 
