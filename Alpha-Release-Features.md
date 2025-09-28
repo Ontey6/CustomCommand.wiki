@@ -28,7 +28,7 @@ But because the § codes are standardized in even vanilla minecraft, they are in
 If you used another plugin that uses this format frequently,
 you can easily use them here too.
 
-They follow the format &#<hex> or §#<hex>, where <hex> is your hex number:
+They follow the format &#\<hex> or §#\<hex>, where \<hex> is your hex number:
 
 `&#ff0000Red §#00ff00Green &#0000ffBlue`
 
