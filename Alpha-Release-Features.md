@@ -36,10 +36,11 @@ They can also be escaped with &&# or §§#:
 
 `&&#aa00ff`
 
-## Components
+## Mini Message
+[Mini Message](https://docs.advntr.dev/minimessage/index.html) is a format that lets you create astonishing hex colors and gradients.
 
 # Argument Tab
-Sets the tab to reflect all possible args
+Sets the tab to reflect the args
 
 Copy all args with
 
