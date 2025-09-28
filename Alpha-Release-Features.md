@@ -50,7 +50,7 @@ tab: args
 
 Or just single arguments
 
-```
+```yaml
 tab:
   1: args
   2: players
