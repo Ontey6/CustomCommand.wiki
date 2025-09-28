@@ -37,3 +37,6 @@ They can also be escaped with &&# or §§#:
 `&&#aa00ff`
 
 ## Components
+
+# Argument Tab
+Sets the tab to reflect all possible args
