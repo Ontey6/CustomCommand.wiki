@@ -40,3 +40,17 @@ They can also be escaped with &&# or §§#:
 
 # Argument Tab
 Sets the tab to reflect all possible args
+
+Copy all args with
+
+```yaml
+tab: args
+```
+
+Or just single arguments
+
+```
+tab:
+  1: args
+  2: players
+```
