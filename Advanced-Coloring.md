@@ -1,0 +1,81 @@
+# Advanced Coloring - v0.5
+Advanced Coloring can be used in every kind of message; message, broadcast...
+
+Added full component (mini-message) support.
+
+I'll just showcase some of component's capabilities.
+
+## Legacy Color Codes
+You need to memorize random characters, and have only limited colors.
+
+Still they are short and efficient to use,
+other than mini-message which makes you type out the colors
+
+That is the main reason they are still commonly used
+
+You can use & or § to create these colors:
+
+`&eHello, §bPlayer`
+
+When using &, you can also escape them with &&:
+
+`&e&&e &c&&c`
+
+But because the § codes are standardized in even vanilla minecraft, they are inescapable.
+
+## Legacy Hex
+If you used another plugin that uses this format frequently,
+you can easily use them here too.
+
+They follow the format &#\<hex> or §#\<hex>, where \<hex> is your hex number:
+
+`&#ff0000Red §#00ff00Green &#0000ffBlue`
+
+They can also be escaped with &&# or §§#:
+
+`&&#aa00ff`
+
+## Mini Message
+[Mini Message](https://docs.advntr.dev/minimessage/index.html) is a format that lets you create astonishing hex colors and gradients.
+
+You can add simple colors like this:
+
+`<red>` `<green>` `<blue>`
+
+But it also supports hex:
+
+`<#ff00ff>`
+
+This plugin specifically also supports rgb:
+
+`<255,100,0>` or `<0-255-0>`
+
+This is escapable via `\<r,g,b>` or `\<r-g-b>`
+
+Actually, this plugin translates all possibilities that to specify a color to mini-message.
+
+Just because mini-message blocks legacy codes.
+
+## End-Codes
+You can also end colors, which is a native mini-message feature I implemented into all coloring methods.
+
+If you have lots of decorations and different colors,
+and then want to make something use the default color,
+it will get messy.
+
+```
+without end codes:
+&l&o&e Hello, &r&l&o World
+
+with end codes:
+&l&o&e Hello, &/e World
+```
+
+**Format**
+- &/e
+- §/e
+- &/#ff00ff
+- §/#ff00ff
+- \</yellow>
+- </#ff00ff>
+- </255,0,255>
