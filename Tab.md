@@ -45,3 +45,20 @@ no-tab:
 ```
 
 This defaults to to `players`
+
+# Argument Tab - v0.5
+Sets the tab to reflect the args
+
+Copy all args with
+
+```yaml
+tab: args
+```
+
+Or just single arguments
+
+```yaml
+tab:
+  1: args
+  2: players
+```
