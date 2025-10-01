@@ -79,3 +79,28 @@ with end codes:
 - \</yellow>
 - </#ff00ff>
 - </255,0,255>
+
+# Mini-Message Abbreviations - v0.5.1
+everyone likes mini-message, but the click events are really lengthy.
+
+So I added some abbreviations for them:
+
+|   Abbreviation   |          Replacement           |       Description           |
+|------------------|--------------------------------|-----------------------------|
+| `<cmd:%arg>`     | <click:run_command:%arg>       | Run the command %arg        |
+| `<suggest:%arg>` | <click:suggest_command:%arg>   | Suggest the command %arg    |
+| `<copy:%arg>`    | <click:copy_to_clipboard:%arg> | Copy the text %arg          |
+| `<url:%arg>`     | <click:open_url:%arg>          | Opens the url %arg          |
+| `<uurl:%arg>`    | \<u><u><click:open_url:%arg>       | Same as url, but underlined |
+
+They can all be escaped with \<tag> ( e.g. `\<url:modrinth.com/plugin/ccmd/version/0.5>` )
+
+Also, all of them have ending tags: `</tag-name>` ( e.g. `</cmd>`
+
+They all follow this format: `< name splitter quote input quote >`
+
+The splitter is optional when using quotes can be of any of these chars: `+ : ; , = -`
+
+The quotes HAVE TO BE THE SAME, are optional and can be: `" '`
+
+The input may not contain right angle brackets (`>`) or, if unquoted, also no whitespaces (`\s \t \r`)
