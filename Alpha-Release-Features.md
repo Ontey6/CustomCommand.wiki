@@ -57,7 +57,7 @@ If you spot any error, feel free to leave a comment on bukkit, spigot...
 **Changes:**
 - Added escaping to all coloring methods
 - made legacy colors escapable with \&e too rather than just &&e
-- allow spaces in <r,g,b>: <_r,_g,_b_> (underscores are possible spaces)
+- allow spaces in <r,g,b>: <_r,_g,\_b\_> (underscores are possible spaces)
 
 # Updater Join Message
 Now sends a message to OP's who join.
