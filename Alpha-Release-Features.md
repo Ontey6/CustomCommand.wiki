@@ -12,7 +12,7 @@ So I added some abbreviations for them:
 | `<suggest:%arg>` | <click:suggest_command:%arg>   | Suggest the command %arg    |
 | `<copy:%arg>`    | <click:copy_to_clipboard:%arg> | Copy the text %arg          |
 | `<url:%arg>`     | <click:open_url:%arg>          | Opens the url %arg          |
-| `<uurl:%arg>`    | <u><click:open_url:%arg>       | Same as url, but underlined |
+| `<uurl:%arg>`    | \<u><u><click:open_url:%arg>       | Same as url, but underlined |
 
 They can all be escaped with \<tag> ( e.g. `\<url:modrinth.com/plugin/ccmd/version/0.5>` )
 
