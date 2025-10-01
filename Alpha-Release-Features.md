@@ -6,12 +6,13 @@ everyone likes mini-message, but the click events are really lengthy.
 
 So I added some abbreviations for them:
 
-|   Abbreviation   |          Replacement           |       Description        |
-|------------------|--------------------------------|--------------------------|
-| `<cmd:%arg>`     | <click:run_command:%arg>       | Run the command %arg     |
-| `<suggest:%arg>` | <click:suggest_command:%arg>   | Suggest the command %arg |
-| `<copy:%arg>`    | <click:copy_to_clipboard:%arg> | Copy the text %arg       |
-| `<url:%arg>`     | <click:open_url:%arg>          | Opens the url %arg       |
+|   Abbreviation   |          Replacement           |       Description           |
+|------------------|--------------------------------|-----------------------------|
+| `<cmd:%arg>`     | <click:run_command:%arg>       | Run the command %arg        |
+| `<suggest:%arg>` | <click:suggest_command:%arg>   | Suggest the command %arg    |
+| `<copy:%arg>`    | <click:copy_to_clipboard:%arg> | Copy the text %arg          |
+| `<url:%arg>`     | <click:open_url:%arg>          | Opens the url %arg          |
+| `<uurl:%arg>`    | <u><click:open_url:%arg>       | Same as url, but underlined |
 
 They can all be escaped with \<tag> ( e.g. `\<url:modrinth.com/plugin/ccmd/version/0.5>` )
 
