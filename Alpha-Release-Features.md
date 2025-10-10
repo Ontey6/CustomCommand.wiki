@@ -18,10 +18,12 @@ ccmd-with-signatures:
       command:
         commands: 'minecraft:tellraw <arg1> “<arg2..>”'
         message: '&e<player> >> <arg1> &f-&8<arg2..>'
+
+# also highly recursive
 gamemode:
   aliases: gm
   signatures:
-    Full:
+    Main:
       regex: '(survival|creative|adventure|spectator)( \S+)?'
       command:
         condition: '<sender.isPlayer> || <args-length> == 2'
@@ -33,13 +35,13 @@ gamemode:
       command:
         commands:
           - '<condition> <arg1> == 0 || <arg1> == s'
-          - 'minecraft:gamemode survival <arg2>'
+          - 'customcommand:gamemode survival <arg2>'
           - '<condition> <arg1> == 1 || <arg1> == c'
-          - 'minecraft:gamemode creative <arg2>'
+          - 'customcommand:gamemode creative <arg2>'
           - '<condition> <arg1> == 2 || <arg1> == a'
-          - 'minecraft:gamemode adventure <arg2>'
+          - 'customcommand:gamemode adventure <arg2>'
           - '<condition> <arg1> == sp || <arg1> == spec'
-          - 'minecraft:gamemode spectator <arg2>'
+          - 'customcommand:gamemode spectator <arg2>'
     Short-player:
       regex: '0|1|2|s|c|a|sp|spec'
       command:
