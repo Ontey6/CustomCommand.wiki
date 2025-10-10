@@ -6,14 +6,14 @@ Fields are keys in the YAML file that can be either a String or List.
 
 In code, they are Lists, and when the YAML returns a String, they are stored as a singleton list.
 
-Source code v0.3 P1:
+Source code v2.0:
 
 ```java
 @NotNull
 public static List<String> getField(YamlConfiguration config, String path) {
-   if(config.isString(path))
-      return Collections.singletonList(config.getString(path));
-   return getList(config, path);
+   return !config.isList(path) && config.isSet(path) // empty list if not set
+     ? config.getString(path)
+     : getList(config, path);
 }
 ```
 
@@ -26,7 +26,7 @@ Source code 0.2:
 public static List<String> getList(YamlConfiguration config, String path) {
    List<String> out = new ArrayList<>();
    List<?> list = config.getList(path);
-   if (list == null || list.isEmpty())
+   if(list == null || list.isEmpty())
       return out;
    for(Object obj : list)
       out.add(obj == null ? "" : obj.toString());
@@ -140,7 +140,7 @@ type: section
 
 reloadable & hotswappable: true
 
-default: `Command::NO_TAB`
+default: `Command#NO_TAB`
 
 # No Tab
 The tab completer that is shown when there is no custom tab.
