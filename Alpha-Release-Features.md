@@ -51,3 +51,6 @@ gamemode:
 ```
 
 Right now, tab isn’t effected by this and will always use the default command's one
+
+# Warmup and cooldown
+Warmups are a delay the command is run after.
