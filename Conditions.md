@@ -6,20 +6,28 @@ Here we are using Command Conditions, [Advanced Broadcast Conditions](Advanced-B
 The commands Field has to be a List.
 
 # Format
-Conditions follow the Actionholder Format, so they might look different for you.
+Conditions follow the Placeholder Format (v0.5), so they might look different for you.
 
 Conditions accept the [Config true values](Config#Boolean-True) as true.
 
 Structure:
-`<!condition> condition`
+`<condition> condition`
 
 Also note that conditions remove all spaces, so for spaces you need to use the placeholder `space`.
 
-Right now, there is a bit of a problem with using args in the format of `argN..` or the all placeholders that return more than one arg.
-The problem is, that args are joined with a space, but conditions remove all spaces before and won't remove the argument spaces.
-This might be fixed when adding placeholders with arguments.
+# Preconditions
+Condition(s) that have to be true in order for the command to execute.
 
-# How to use
+## Usage
+```yaml
+player-command:
+  condition: '<sender.isPlayer>'
+  condition-error: ''
+```
+
+# Command Conditions
+
+## Usage
 To make conditions effective, you put a command in the next line and it will only be run if the condition passes.
 
 example:
@@ -62,7 +70,7 @@ re-op:
 
 Now the command also requires the player to be OP to try to make the player an op again
 
-I am aware, that this example is not really useful because permission exist, but it covers all three important cases that need to be covered.
+because of the name checking, this is very secure.
 
 # Operators
 Here is a full list of operators:
