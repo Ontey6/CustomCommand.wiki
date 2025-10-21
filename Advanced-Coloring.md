@@ -21,7 +21,7 @@ When using &, you can also escape them with &&:
 
 `&e&&e &c&&c`
 
-This plugin serializes its custom color methods to mini-message, therefore `\§a` will output an escaped `<green>`
+This plugin serializes its custom color methods to mini-message, therefore `\§a` will output an escaped `&a`
 
 ## Legacy Hex
 If you used another plugin that uses this format frequently,
