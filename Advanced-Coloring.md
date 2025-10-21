@@ -6,7 +6,7 @@ Added full component (mini-message) support.
 I'll just showcase some of component's capabilities.
 
 ## Legacy Color Codes
-You need to memorize random characters, and have only limited colors.
+Big con: You need to memorize random characters, and have only limited colors.
 
 Still they are short and efficient to use,
 other than mini-message which makes you type out the colors
@@ -21,7 +21,7 @@ When using &, you can also escape them with &&:
 
 `&e&&e &c&&c`
 
-But because the § codes are standardized in even vanilla minecraft, they are inescapable.
+This plugin serializes its custom color methods to mini-message, therefore `\§a` will output an escaped `<green>`
 
 ## Legacy Hex
 If you used another plugin that uses this format frequently,
