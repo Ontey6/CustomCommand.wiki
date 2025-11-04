@@ -1,1 +1,1 @@
-You can start by [Getting Started](Getting-Started)
+CustomCommand/CCMD is a command creation plugin for paper 1.21+.
