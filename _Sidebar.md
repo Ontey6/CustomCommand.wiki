@@ -4,6 +4,7 @@
 
 # User Guides
 - [Command Structure](https://github.com/Ontey6/CustomCommand/wiki/Command-Structure)
+- [Command Features](https://github.com/Ontey6/CustomCommand/wiki/Features)
 
 # Dev Guides
 - [Documentation](https://github.com/Ontey6/CustomCommand/wiki/Documentation)
