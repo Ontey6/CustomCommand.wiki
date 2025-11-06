@@ -10,7 +10,7 @@ But you probably don’t want that, but rather a boolean, displaying the conditi
 
 You achieve it by using a Macro Strings:
 ```yaml
-message: Admin = $(<player> == Admin)
+message: ‘Admin = $(<player> == Admin)‘
 ```
 
 ## Ternary
