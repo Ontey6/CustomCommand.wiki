@@ -41,11 +41,11 @@ This is very convenient in this situation, for example:
 
 ```yaml
 # Conditions
-- '<!condition> <arg1>'
-- '<!msg>&eYes'
-- '<!condition> <arg1> == false'
-- '<!msg>&cNo'
+- '<condition> <arg1>'
+- '<msg>&eYes'
+- '<condition> <arg1> == false'
+- '<msg>&cNo'
 
 # Ternary
-- '<!msg>$(<arg1> ? &eYes : &cNo)'
+- 'tellraw <player> “$(<arg1> ? &eYes : &cNo)”'
 ```
