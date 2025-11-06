@@ -24,3 +24,25 @@ Extension of the example before:
 ```yaml
 message: $(<player> == Admin ? &aYou are an admin! : &cYou are not an admin!)
 ```
+
+## Math operations
+With them, you can evaluate simple maths.
+
+For more complex calculations, use the PlaceholderAPI maths extension
+
+Math operations expect the format `number + op + number` and won't be recognized as such otherwise.
+
+The allowed characters are:
+
+| Operator | Description           |
+|----------|-----------------------|
+| *        | Multiplication        |
+| /        | Division              |
+| %        | Remainder of division |
+| +        | Addition              |
+| ^        | Exponentiation        |
+| -        | Subtraction           |
+
+Example:
+
+`10 + 10` to `20`
