@@ -22,5 +22,5 @@ The true and false output are trimmed; spaces on the left and right are removed
 
 Extension of the example before:
 ```yaml
-message: $(<player> == Admin` ? &aYou are an admin! : &cYou are not an admin!)
+message: $(<player> == Admin ? &aYou are an admin! : &cYou are not an admin!)
 ```
