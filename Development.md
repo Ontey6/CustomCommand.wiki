@@ -4,7 +4,10 @@ This plugin is a command creation plugin that should:
 - be feature-rich
 - still be minimal
 
-## Support
+# Support
 Uses the paper api; won’t have spigot support
 
 Only supports the last major version (1.21.X right now)
+
+# Author
+I’m Ontey, so I use Ontey as name in examples, but that is not my ingame name!
