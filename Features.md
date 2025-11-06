@@ -14,7 +14,9 @@ message: Admin = $(<player> == Admin)
 # output: Admin = true/false
 ```
 
-## Ternary
+<details>
+<summary><h2>Ternary</h2></summary>
+
 Now, you do not always want just a boolean, but rather a nice text.
 
 That is achieved by using Ternary, which follows this Syntax: `$(<condition> ? <true_output> : <false_output>)`
@@ -25,6 +27,7 @@ Extension of the example before:
 ```yaml
 message: $(<player> == Admin ? &aYou are an admin! : &cYou are not an admin!)
 ```
+</details>
 
 ## Math operations
 With them, you can evaluate simple maths.
@@ -33,7 +36,8 @@ For more complex calculations, use the PlaceholderAPI maths extension
 
 Math operations expect the format `number + op + number` and won't be recognized as such otherwise.
 
-The allowed characters are:
+<details>
+<summary><b>allowed characters</b></summary>
 
 | Operator | Description           |
 |----------|-----------------------|
@@ -43,6 +47,8 @@ The allowed characters are:
 | +        | Addition              |
 | ^        | Exponentiation        |
 | -        | Subtraction           |
+
+</details>
 
 Example:
 
