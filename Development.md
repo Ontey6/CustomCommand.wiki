@@ -7,4 +7,4 @@ This plugin is a command creation plugin that should:
 ## Support
 Uses the paper api; won’t have spigot support
 
-Only supports the last major version (1.21.X right now)###
+Only supports the last major version (1.21.X right now)
