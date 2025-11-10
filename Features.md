@@ -1,4 +1,5 @@
-# Macro Strings
+<details>
+<summary><h1>Macro Strings</summary>
 Macro Strings are a utility for logic like conditions and maths.
 
 With them, you can simply evaluate complex conditions and use ternary.
@@ -14,9 +15,6 @@ message: Admin = $(<player> == Admin)
 # output: Admin = true/false
 ```
 
-<details>
-<summary><h2>Ternary</h2></summary>
-
 Now, you do not always want just a boolean, but rather a nice text.
 
 That is achieved by using Ternary, which follows this Syntax: `$(<condition> ? <true_output> : <false_output>)`
@@ -27,7 +25,6 @@ Extension of the example before:
 ```yaml
 message: $(<player> == Admin ? &aYou are an admin! : &cYou are not an admin!)
 ```
-</details>
 
 ## Math operations
 With them, you can evaluate simple maths.
@@ -53,3 +50,4 @@ Math operations expect the format `number + op + number` and won't be recognized
 Example:
 
 `10 + 10` to `20`
+</details>
