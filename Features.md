@@ -1,4 +1,4 @@
-<details>
+<details open>
 <summary><h1>Macro Strings</summary>
 Macro Strings are a utility for logic like conditions and maths.
 
