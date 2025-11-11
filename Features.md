@@ -51,3 +51,30 @@ Example:
 
 `10 + 10` to `20`
 </details>
+
+<details open>
+<summary><h1>Advanced Coloring</summary>
+
+## Legacy
+Format: `\<symbol>\<char>`
+
+The symbol can be either `&` or `§`.
+
+The char determines the color. For  example, `e` is yellow and `a` is green.
+
+If the symbol is an ampersand `&`, you can escape them with either `\&e` or `&&e`.
+
+That is not the case for `§`, as it is the official mojang way of adding colors.
+
+## Mini Message
+This format can do way more than just colors, check out their wiki for more information.
+
+## Legacy Hex
+Format: `\<symbol>#\<hex>`
+
+The symbol can be `&` or `§`.
+
+The hex can be upper case (`FF00AA`) or lowercase (`ff00aa`).
+
+You can escape these with `\<symbol>`…
+</details>
