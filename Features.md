@@ -77,4 +77,48 @@ The symbol can be `&` or `§`.
 The hex can be upper case (`FF00AA`) or lowercase (`ff00aa`).
 
 You can escape these with `\<symbol>#\<hex>`
+
+## End-Codes
+You can also end colors, which is a native mini-message feature I implemented into all coloring methods.
+
+```
+without end codes:
+&l&o&e Hello, &r&l&o World
+
+with end codes:
+&l&o&e Hello, &/e World
+```
+
+**Format**
+- &/e
+- §/e
+- &/#ff00ff
+- §/#ff00ff
+- \</yellow>
+- </#ff00ff>
+- </255,0,255>
+
+# Mini-Message Abbreviations - v0.5.1
+everyone likes mini-message, but the click events are really lengthy.
+
+So I added some abbreviations for them:
+
+|   Abbreviation   |          Replacement           |       Description           |
+|------------------|--------------------------------|-----------------------------|
+| `<cmd:%arg>`     | <click:run_command:%arg>       | Run the command %arg        |
+| `<suggest:%arg>` | <click:suggest_command:%arg>   | Suggest the command %arg    |
+| `<copy:%arg>`    | <click:copy_to_clipboard:%arg> | Copy the text %arg          |
+| `<url:%arg>`     | <click:open_url:%arg>          | Opens the url %arg          |
+| `<uurl:%arg>`    | \<u><u><click:open_url:%arg>   | Same as url, but underlined |
+
+They can all be escaped with \<tag> ( e.g. `\<url:modrinth.com/plugin/ccmd/version/0.5>` )
+
+Also, all of them have ending tags: `</tag-name>` ( e.g. `</cmd>`
+
+They all follow this format: `< name : quote input quote >`
+
+Both quotes have to be the same and can be `“` or `‘`
+
+Since v2.0, quotes are required
+
 </details>
