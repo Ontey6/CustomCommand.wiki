@@ -76,5 +76,5 @@ The symbol can be `&` or `§`.
 
 The hex can be upper case (`FF00AA`) or lowercase (`ff00aa`).
 
-You can escape these with `\<symbol>`…
+You can escape these with `\<symbol>#\<hex>`
 </details>
