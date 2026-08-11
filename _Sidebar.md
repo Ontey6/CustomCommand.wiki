@@ -14,4 +14,4 @@
 - [Development](https://github.com/Ontey6/CustomCommand/wiki/Development)
 
 # Version 2.0
-Documentation coming soon
+[Getting Started](https://github.com/Ontey6/CustomCommand/wiki/Getting-Started-v2)
