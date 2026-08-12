@@ -1,6 +1,3 @@
-Custom command creation with utilities that make it feel easy.
+Custom command v1 and v2 have completely separate syntax and features.
 
-### Compatibility
-- 1.21.X
-- Paper (or higher)
-- Java 21+
+Therefore, there's also separate wikis for [v1](https://github.com/Ontey6/CustomCommand/wiki/Getting-Started) and [v2](https://github.com/Ontey6/CustomCommand/wiki/Getting-Started-v2).
