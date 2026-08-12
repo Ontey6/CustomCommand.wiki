@@ -1,6 +1,9 @@
 # Clearing up some terms
 - The sender is a player or console (possibly a command block) That ran the command.
-- The executor is the entity this command was executed as. Defaults to the `sender`. is null if 
+- The executor is the entity this command was executed as. Defaults to the `sender`.
+  Is null if the executor is a console or command block.
+  Can be changed, e.g. by using `/execute as`.
+- The root is the 'base section' where you define the description, permission and aliases.
 
 # Command Root
 First, you have to specify the name as a section:
@@ -103,13 +106,15 @@ Arguments may have an execution and requirement declaration just like literals, 
 Because arguments are first evaluated when the player runs the command, the values are not constant.
 Therefore, you have to get them with `getArgument("<argument-name>")`
 
+There are very many argument type providers, so look at the list [here](https://github.com/Ontey6/CustomCommand/wiki/Argument-Type-Providers-v2)
+
 ```yaml
 my-custom-command
   ...
   then:required-xp:
     type: ARGUMENT # This is required for arguments
     argument:
-      type: INTEGER
+      type: INTEGER # argument type provider
       min: 1
       max: 200
     executes:
@@ -133,3 +138,30 @@ my-custom-command
 You now have a command where a player can test whether they have the required xp
 
 ## Suggestions
+Arguments can have suggestions.
+These are clickable bits of text that can have a tooltip.
+When clicked, they insert the text that they hold at your mouse position.
+When hovered, they show their tooltip (if they have one)
+
+```yaml
+my-custom-command:
+  ...
+  then:required-xp:
+    ...
+    suggests:
+      type: LIST
+      list:
+        - 80
+        - value: 100
+          tooltip: 'The default value'
+        - 120
+        - value: 150
+          tooltip: 'The advanced value'
+```
+
+# Conclusion
+That was a showcase of the biggest features of this plugin and how you can use them.
+Still, there's several other ways to utilize these features.
+These will be on the wiki too.
+
+I hope you can build a simple command with this plugin now :)
