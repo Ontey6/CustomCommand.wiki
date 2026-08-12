@@ -19,5 +19,4 @@ This file contains some examples of commands you can create with the plugin.
 You can look at them to find out some things about the commands quickly.
 
 ## Creating your own commands
-When you've either looked at the examples or the wiki, you can create your own command.
-It is recommended that you don't create your own commands in `examples.yml`, but rather create your own command file and create it in there.
+Create a command file for your custom commands and [create your first command](https://github.com/Ontey6/CustomCommand/wiki/First-Command-v2)
