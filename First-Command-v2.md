@@ -1,8 +1,9 @@
 # Clearing up some terms
-- The sender is a player or console (possibly a command block) That ran the command.
-- The executor is the entity this command was executed as. Defaults to the `sender`.
-  Is null if the executor is a console or command block.
-  Can be changed, e.g. by using `/execute as`.
+- The sender is the player or console (possibly a command block) that ran the command.
+- The executor is the entity this command was executed as.
+  Defaults to the `sender`.
+  Is null if the executor is a console.
+  Using other commands, this can be changed, e.g. by using `/execute as`.
 - The root is the 'base section' where you define the description, permission and aliases.
 
 # Command Root
