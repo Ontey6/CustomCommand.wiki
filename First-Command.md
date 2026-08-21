@@ -50,7 +50,7 @@ my-custom-command:
 You now have a command that says `Hello World` when you execute it.
 
 There are many other execution types other than `COMMANDS`.
-You can find more of them [here](https://github.com/Ontey6/CustomCommand/wiki/Execution-Types-v2)
+You can find more of them [here](https://github.com/Ontey6/CustomCommand/wiki/Execution-Types)
 
 ## Adding a requirement
 Sometimes, you want to require players to fit certain criteria for them to be able to see and run the command.
@@ -107,7 +107,7 @@ Arguments may have an execution and requirement declaration just like literals, 
 Because arguments are first evaluated when the player runs the command, the values are not constant.
 Therefore, you have to get them with `getArgument("<argument-name>")`
 
-There are very many argument type providers, so look at the list [here](https://github.com/Ontey6/CustomCommand/wiki/Argument-Type-Providers-v2)
+There are very many argument type providers, so look at the list [here](https://github.com/Ontey6/CustomCommand/wiki/Argument-Type-Providers)
 
 ```yaml
 my-custom-command
