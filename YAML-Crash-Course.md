@@ -83,8 +83,3 @@ list2: ['Hello', 'World']
 
 empty-list: []
 ```
-
-# Fields
-This is only in the plugin!
-
-Fields can be a List or a String.
