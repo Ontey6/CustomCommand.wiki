@@ -110,7 +110,7 @@ Therefore, you have to get them with `getArgument("<argument-name>")`
 There are very many argument type providers, so look at the list [here](https://github.com/Ontey6/CustomCommand/wiki/Argument-Type-Providers)
 
 ```yaml
-my-custom-command
+my-custom-command:
   ...
   then:required-xp:
     type: ARGUMENT # This is required for arguments
