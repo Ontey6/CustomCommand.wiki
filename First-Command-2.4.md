@@ -51,7 +51,7 @@ my-custom-command:
 
 You now have a command that says `Hello World` when you execute it.
 
-There are many other execution types other than `COMMAND`.
+There are many other execution types other than `command`.
 You can find more of them [here](https://github.com/Ontey6/CustomCommand/wiki/Execution-Types)
 
 ## Adding a requirement
