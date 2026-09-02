@@ -91,7 +91,7 @@ my-custom-command:
   literal:advanced:
     requires:
       type: javascript
-      javascript: () => isSenderPlayer && sender.getLevel >= 150
+      javascript: () => isSenderPlayer && sender.getLevel() >= 150
     executes:
       type: command
       command:
