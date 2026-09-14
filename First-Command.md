@@ -5,7 +5,8 @@
   Is null if the executor is a console.
   Using other commands, this can be changed, e.g. by using `/execute as`.
 - The source is an object that holds the sender (`getSender()`), executor (`getExecutor()`) and location (`getLocation()`).
-- The root is the 'base section' where you define the description, permission and aliases.
+- The base section of a command (section) is where you define the description, permission… of the section.
+- The root is the actual command, not referring to any of its sections.
 
 # Command Root
 First, you have to specify the name as a section:
