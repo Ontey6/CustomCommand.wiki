@@ -1,11 +1,80 @@
 A substantial part of this is AI generated.
 
-| Identifier (Key) | Description | Example (YAML) |
-|---|---|---|
-| actionbar | Displays a message on the player's action bar, optionally broadcasting it to everyone. | yaml<br>type: "actionbar"<br>actionbar:<br>  actionbar: "<green>Welcome!</green>" # Required<br>  broadcast: false # Optional (default: false)<br> |
-| boss_bar | Displays a customizable boss bar with progress, color, overlay, flags, and a duration. | yaml<br>type: "boss_bar"<br>boss-bar:<br>  name: "<red>Boss Health</red>" # Required<br>  progress: 1.0 # Required (float 0.0 to 1.0)<br>  color: "RED" # Required (BossBar.Color enum)<br>  overlay: "PROGRESS" # Optional (BossBar.Overlay enum, default: PROGRESS)<br>  flags: # Optional list of BossBar.Flag enums<br>    - "DARKEN_SCREEN"<br>  stay-ticks: 100 #Required duration in ticks (-1 for staying for ever)<br>  broadcast: false # Optional (default: false)<br> |
-| command | Executes one or multiple commands either as the console or player, with an option to broadcast. | yaml<br>type: "command"<br>command:<br>  command: "say Hello" # Required if commands list is absent<br>  commands: # Can be used instead of a single 'command'<br>    - "give @s diamond 1"<br>    - "heal @s"<br>  run-as-console: true # Optional (default: false)<br>  broadcast: false # Optional (default: false)<br> |
-| javascript | Evaluates inline JavaScript code directly upon execution. | yaml<br>type: "javascript"<br>javascript: "() => sender.sendMessage('Hello from JS!');" # Required<br> |
-| javascript_reference | Executes a JavaScript script referenced from an external file in CustomCommand/javascript. | yaml<br>type: "javascript_reference"<br>javascript-file: "my_script.js" # Required<br> |
-| message | Sends a chat message to the player, optionally broadcasting it. | yaml<br>type: "message"<br>message:<br>  message: "<yellow>Command executed successfully!</yellow>" # Required<br>  broadcast: false # Optional (default: false)<br> |
-| title | Displays a screen title with an optional subtitle and display timing settings. | yaml<br>type: "title"<br>title:<br>  title: "<bold><gold>VICTORY!</gold></bold>" # Required<br>  subtitle: "<gray>You won the game!</gray>" # Optional<br>  times: # Optional timing settings (currently set values are the defaults)<br>    fade-in: "10t"<br>    stay: "70t"<br>    fade-out: "20t"<br>  broadcast: false # Optional (default: false)<br> |
+<table>
+  <thead>
+    <tr>
+      <th>Identifier (Key)</th>
+      <th>Description</th>
+      <th>Example (YAML)</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>actionbar</td>
+      <td>Displays a message on the player's action bar, optionally broadcasting it to everyone.</td>
+      <td><pre><code class="language-yaml">type: "actionbar"
+actionbar:
+  actionbar: "<green>Welcome!</green>" # Required
+  broadcast: false # Optional (default: false)</code></pre></td>
+    </tr>
+    <tr>
+      <td>boss_bar</td>
+      <td>Displays a customizable boss bar with progress, color, overlay, flags, and a duration.</td>
+      <td><pre><code class="language-yaml">type: "boss_bar"
+boss-bar:
+  name: "<red>Boss Health</red>" # Required
+  progress: 1.0 # Required (float 0.0 to 1.0)
+  color: "RED" # Required (BossBar.Color enum)
+  overlay: "PROGRESS" # Optional (BossBar.Overlay enum, default: PROGRESS)
+  flags: # Optional list of BossBar.Flag enums
+    - "DARKEN_SCREEN"
+  stay-ticks: 100 #Required duration in ticks (-1 for staying for ever)
+  broadcast: false # Optional (default: false)</code></pre></td>
+    </tr>
+    <tr>
+      <td>command</td>
+      <td>Executes one or multiple commands either as the console or player, with an option to broadcast.</td>
+      <td><pre><code class="language-yaml">type: "command"
+command:
+  command: "say Hello" # Required if commands list is absent
+  commands: # Can be used instead of a single 'command'
+    - "give @s diamond 1"
+    - "heal @s"
+  run-as-console: true # Optional (default: false)
+  broadcast: false # Optional (default: false)</code></pre></td>
+    </tr>
+    <tr>
+      <td>javascript</td>
+      <td>Evaluates inline JavaScript code directly upon execution.</td>
+      <td><pre><code class="language-yaml">type: "javascript"
+javascript: "() => sender.sendMessage('Hello from JS!');" # Required</code></pre></td>
+    </tr>
+    <tr>
+      <td>javascript_reference</td>
+      <td>Executes a JavaScript script referenced from an external file in CustomCommand/javascript.</td>
+      <td><pre><code class="language-yaml">type: "javascript_reference"
+javascript-file: "my_script.js" # Required</code></pre></td>
+    </tr>
+    <tr>
+      <td>message</td>
+      <td>Sends a chat message to the player, optionally broadcasting it.</td>
+      <td><pre><code class="language-yaml">type: "message"
+message:
+  message: "<yellow>Command executed successfully!</yellow>" # Required
+  broadcast: false # Optional (default: false)</code></pre></td>
+    </tr>
+    <tr>
+      <td>title</td>
+      <td>Displays a screen title with an optional subtitle and display timing settings.</td>
+      <td><pre><code class="language-yaml">type: "title"
+title:
+  title: "<bold><gold>VICTORY!</gold></bold>" # Required
+  subtitle: "<gray>You won the game!</gray>" # Optional
+  times: # Optional timing settings (currently set values are the defaults)
+    fade-in: "10t"
+    stay: "70t"
+    fade-out: "20t"
+  broadcast: false # Optional (default: false)</code></pre></td>
+    </tr>
+  </tbody>
+</table>
