@@ -13,6 +13,9 @@ In there, you can create YAML (`.yml`) files with custom commands.
 You may structure the command files by putting them in sub-folders of the `commands` folder.
 That just means that `commands/economy-commands/vault.yml` would be recognized as a command file.
 
+## Learn YAML
+If you do not know YAML yet, you may want to look at the [YAML Crash-Course](https://github.com/Ontey6/CustomCommand/wiki/YAML-Crash-Course)
+
 ## Looking at the examples
 When the `commands` folder is newly created, a command file called `examples.yml` is added.
 This file contains some examples of commands you can create with the plugin.
